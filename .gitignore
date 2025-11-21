@@ -1,0 +1,12 @@
+# Binaries
+pokedex_go
+
+# Logs
+repl.log
+
+# macOS
+.DS_Store
+
+# Go build artifacts (local cache files shouldn’t be tracked)
+*.out
+coverage.txt
